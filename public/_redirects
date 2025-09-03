@@ -1,0 +1,34 @@
+# Redirects Configuration for Netlify
+
+# SPA fallback - serve index.html for all routes that don't match files
+/*    /index.html   200
+
+# API redirects (if you have a backend API)
+/api/*  https://your-api-domain.com/api/:splat  200
+
+# Redirect old URLs (if migrating from another site)
+# /old-blog    /blog    301
+# /old-portfolio    /projects    301
+
+# Trailing slash redirects
+/*    /   200!
+
+# Force HTTPS redirect (if not using Netlify's automatic HTTPS)
+http://yourdomain.com/*    https://yourdomain.com/:splat    301!
+http://www.yourdomain.com/*    https://yourdomain.com/:splat    301!
+
+# Admin security - block unauthorized access patterns
+/admin/config.json    /404.html    404
+/admin/.env    /404.html    404
+/admin/secrets    /404.html    404
+
+# Block common attack patterns
+/.env    /404.html    404
+/.git/*    /404.html    404
+/config.json    /404.html    404
+/database.json    /404.html    404
+
+# SEO-friendly redirects
+/cv    /resume    301
+/download-resume    /resume    301
+/contact-me    /contact    301

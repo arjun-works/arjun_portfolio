@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Common directories to disallow
+Disallow: /admin/
+Disallow: /api/
+Disallow: /.env
+Disallow: /node_modules/
+Disallow: /src/
+
+# Allow important files
+Allow: /assets/
+Allow: /images/
+Allow: /*.css
+Allow: /*.js
